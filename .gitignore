@@ -1,0 +1,25 @@
+# Entornos y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Datos reales, PDFs pesados, imágenes y Excels operativos
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.png
+*.jpg
+*.jpeg
+_tmp_paginas/
+
+# Credenciales, sesiones del navegador y variables locales
+.env
+*.pkl
+user_data/
